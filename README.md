@@ -1,5 +1,5 @@
 P-language
--A simple project I made for makes C not lonely again
+-A simple project I made for makes C to be not lonely again
 
 ---
 
